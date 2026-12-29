@@ -1,0 +1,4 @@
+# Original visual identity
+Warm parchment, clay orange, teal, ochre and violet form four independent synthetic poster studies. Each original SVG plate is generated from actual symbolic partition rectangles, not imported print textures or photography. The cover and four plates plus mark are distinct; large serif headline and compact register labels create an editorial print-inspired hierarchy.
+The workbench presents native draft controls, exact numeric area receipts, actual SVG region rectangles and outlines, and a sixteen-row mask table. The selected visible layer is outlined by a dashed stroke; a clear binary label and exact receipts describe the graphic independently of color. Narrow panes stack naturally.
+Official Framer afterprint marketplace listing informed broad poster hierarchy only; no source/art/text/exact layout copied.
