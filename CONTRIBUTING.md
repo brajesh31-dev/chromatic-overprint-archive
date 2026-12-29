@@ -1,0 +1,2 @@
+# Contributing
+Keep the archive an independent symbolic screen model, not physical print, ink, pigment or calibration guidance. Do not import copied assets, copyrighted print artwork, fonts or real client materials. Changes to geometry or color must update independent unit-cell and integer-rational tests plus actual SVG browser assertions. Preserve native controls and text receipts. Run model and browser checks before proposing changes. No release/license authority implied.
