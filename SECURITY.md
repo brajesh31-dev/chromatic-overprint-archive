@@ -1,0 +1,2 @@
+# Security
+The app accepts an allowlisted plate key, bounded selected layer/offsets and visibility derived from native checkboxes. SVG uses namespace DOM and numeric attributes plus internally derived RGB; text uses textContent. No personal data, credentials, storage, accounts, uploads or external runtime calls. Report reproducible concerns via repository security reporting if available or minimal issue without secrets. Include commit, browser and synthetic settings. Pinned tools and scoped deployment permissions used; no exhaustive security claim.
