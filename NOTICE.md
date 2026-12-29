@@ -1,0 +1,2 @@
+# Original work and limits
+Chromatic Overprint Archive is fictional. Independent SVG artwork, source and narrative were authored for this project. Official Framer afterprint listing informed broad visual hierarchy only; no proprietary source, exact layout, artwork, text or fonts copied. No real printing, pigment, calibration, clients, fabrication, transactions, audio, licensing grant, release or package publication.
